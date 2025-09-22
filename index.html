@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Personal Portfolio Website</title>
+    <link rel="stylesheet" href="style.css">
+    <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
+</head>
+<body>
+    <div id="header">
+<div class="container">
+    <nav id="navbuttons">
+        <ul>
+            <li><a href='#header'>Home</a></li>
+            <li><a href='#projects'>Projects</a></li>
+            <li><a href='#contact'>Contact</a></li>
+        </ul>
+    </nav>
+    <div class="header-text ">
+         <h1>Hi, I'm <span>Manoj kumar</span></h1>
+         <br>
+        <p>Fullstack Developer </p>
+        <div class="hom-sci">
+            <a href="#"><i class='bx bx-phone' ></i></a>
+            <a href="#"><i class='bx bxl-instagram' ></i></a>
+            <a href="#"><i class='bx bxl-whatsapp' ></i></a>
+        </div>
+    </div>
+</div>
+    </div>
+    <!------------Project section-------------------->
+    <div id="projects">
+        <div class="container">
+            <h1 class="sub-title">My Projects</h1>
+            <div class="projects-list">
+                <div>
+                    <h2>Project 1</h2>
+                    <br>
+                    <p>Coming up</p>
+                </div>
+                <div>
+                    <h2>Project 2</h2>
+                    <br>
+                    <p>Coming up</p>
+                </div>
+                <div>
+                    <h2>Project 3</h2>
+                    <br>
+                    <p>Coming up</p>
+                </div>
+            </div>
+        </div>
+        <br>
+        <br>
+        <br>
+        <br>
+        <br>
+<!------------contact------------>
+     <div id="contact">
+        <div class="container">
+            <div class="row">
+                <div class="contact-left">
+                    <h1 class="sub-title"><center>Contact Me</center></h1>
+                </div>
+            </div>
+            <br>
+
+            <p><h2>Any queries?</h2></p>
+            <div class="contact-right">
+                <form onsubmit="return validateForm()">
+                    <input type="text" id="name" name="Name" placeholder="Your Name">
+                    <input type="email" id="email" name="email" placeholder="Your Email">
+                    <textarea name="Message" rows="6" placeholder="Your Message"></textarea>
+                    <span id="error-msg" style="color: black;"></span>
+                    <br><br>
+                    
+                    <button type="submit" class="btn2">Submit</button>
+                </form>
+            </div>
+        </div>
+    </div>
+    <!-- java script validation -->
+    <script src="index.js"></script>
+
+</body>
+</html>
