@@ -5,14 +5,6 @@ This project showcases my profile, skills, projects, and contact information in 
 
 ---
 
-## 🌐 Live Preview
-
-The portfolio is deployed using **GitHub Pages**:
-
-👉 https://thizizmanojkumar-27.github.io/Example-portfolio/
-
----
-
 ## 🚀 Features
 
 - Clean and modern UI
